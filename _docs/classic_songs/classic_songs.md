@@ -15,22 +15,12 @@ sectionid: classic_songs
    </td>
   </tr>
 
-
   <tr>
    <td width="265px">
      <iframe width="260" height="146" src="https://www.youtube.com/embed/9odisjvWvD0?si=JNEmbOr4lgmD529M" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
    </td>
    <td class="photo-text">
      25年魚鷹 (2024) 陳承光 拍攝
-   </td>
-  </tr>
-
-  <tr> 
-   <td width="265px">
-     <iframe width="260" height="146" src="https://www.youtube.com/embed/gjztaNNuwNY?si=_V_CcNw2HfoKra4K" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-   </td>
-   <td class="photo-text">
-     羅紅攝影藝術館 (2016) 老劉 制作
    </td>
   </tr>
 
@@ -115,7 +105,8 @@ sectionid: classic_songs
    </td>
   </tr>
 
-    <tr> 
+    <tr>
+
    <td width="265px">
      <iframe width="260" height="146" src="https://www.youtube.com/embed/-jWdr-Vegds" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
    </td>
@@ -170,5 +161,3 @@ sectionid: classic_songs
   </tr>
   
 </table>
-
-
